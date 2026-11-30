@@ -1,0 +1,8 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dependencies (if you add any later)
+node_modules/
